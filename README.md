@@ -230,3 +230,4 @@ This project is set up for Vercel, but scripted vault creation also requires dep
 ## License
 
 This repository is provided as an educational demo. Use it at your own risk.
+
